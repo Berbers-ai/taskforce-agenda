@@ -1,8 +1,10 @@
 name: TaskForce Agenda herinneringen
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  # Automatisch versturen staat uit (app wordt nog doorontwikkeld).
+  # Weer aanzetten: haal het hekje weg voor de twee regels hieronder.
+  # schedule:
+  #   - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       test:
